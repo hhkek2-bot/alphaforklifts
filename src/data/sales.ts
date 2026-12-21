@@ -2,13 +2,16 @@ import type { MediaAssetKey } from "./media";
 
 export interface SalesUnitCard {
   id: string;
-  brand: "Toyota" | "HELI" | "AntOn by Jungheinrich" | "Multi-Brand Used";
+  brand: "Toyota" | "HELI" | "AntOn by Jungheinrich";
   condition: "New" | "Refurbished / Used" | "New / Refurbished / Used";
   title: string;
   capacity: string;
-  mastOrLift: string;
+  liftHeight: string;
   powertrain: string;
-  priceDisplay: string;
+  modelsLine?: string;
+  priceNew?: string;
+  priceUsed?: string;
+  priceSingle?: string;
   highlights: string[];
   imageKey: MediaAssetKey;
   storeUrl: string;
@@ -19,11 +22,11 @@ export const featuredSalesUnits: SalesUnitCard[] = [
     id: "anton-ptl-15",
     brand: "AntOn by Jungheinrich",
     condition: "New",
-    title: "AntOn PTL 1.5 Electric Pedestrian Pallet Truck",
-    capacity: "1,500 kg",
-    mastOrLift: "105 mm lift",
-    powertrain: "Lithium-Ion Battery",
-    priceDisplay: "From $1,200",
+    title: "AntOn PTL 1.5 Electric Pallet Truck",
+    capacity: "1.5T (1,500 kg)",
+    liftHeight: "105 mm",
+    powertrain: "Lithium-Ion Electric",
+    priceSingle: "From SGD 1,200",
     highlights: [
       "Zero-maintenance Lithium-Ion opportunity charging",
       "Compact chassis for lorries, docks & tight aisles",
@@ -36,11 +39,11 @@ export const featuredSalesUnits: SalesUnitCard[] = [
     id: "anton-psm-12",
     brand: "AntOn by Jungheinrich",
     condition: "New",
-    title: "AntOn PSM 1.2 Electric Pedestrian Stacker",
-    capacity: "1,200 kg",
-    mastOrLift: "2,430 – 3,530 mm",
-    powertrain: "Lithium-Ion Battery",
-    priceDisplay: "From $2,800",
+    title: "AntOn PSM 1.2 Electric Stacker",
+    capacity: "1.2T (1,200 kg)",
+    liftHeight: "2,430 – 3,530 mm",
+    powertrain: "Lithium-Ion Electric",
+    priceSingle: "From SGD 2,800",
     highlights: [
       "Efficient stacking for light-to-medium warehouse racking",
       "No battery watering or acid maintenance",
@@ -53,11 +56,11 @@ export const featuredSalesUnits: SalesUnitCard[] = [
     id: "anton-cbh-cbm",
     brand: "AntOn by Jungheinrich",
     condition: "New",
-    title: "AntOn CBH 2.0 & CBM 2.5–3.5 4-Wheel Electric",
-    capacity: "2,000 – 3,500 kg",
-    mastOrLift: "3,000 – 4,500 mm",
+    title: "AntOn CBH 2.0 & CBM 2.5–3.5 Forklifts",
+    capacity: "2.0T – 3.5T",
+    liftHeight: "3,000 – 4,500 mm",
     powertrain: "Lithium-Ion 4-Wheel Electric",
-    priceDisplay: "Request Quote",
+    priceSingle: "Request Quote",
     highlights: [
       "Stable 4-wheel counterbalance geometry from 2.0T to 3.5T",
       "Fast opportunity charging between warehouse shifts",
@@ -70,11 +73,11 @@ export const featuredSalesUnits: SalesUnitCard[] = [
     id: "anton-cbm-35",
     brand: "AntOn by Jungheinrich",
     condition: "New",
-    title: "AntOn CBM 2.5–3.5 4-Wheel Electric Counterbalance",
-    capacity: "2,500 / 3,000 / 3,500 kg",
-    mastOrLift: "3,000 – 4,500 mm",
+    title: "AntOn CBM 2.5–3.5 Heavy Electric",
+    capacity: "2.5T / 3.0T / 3.5T",
+    liftHeight: "3,000 – 4,500 mm",
     powertrain: "Lithium-Ion 4-Wheel Electric",
-    priceDisplay: "Request Quote",
+    priceSingle: "Request Quote",
     highlights: [
       "Heavy electric counterbalance for 2.5T–3.5T pallet loads",
       "Lower energy & servicing cost vs legacy IC fleets",
@@ -87,11 +90,11 @@ export const featuredSalesUnits: SalesUnitCard[] = [
     id: "heli-g-diesel",
     brand: "HELI",
     condition: "New",
-    title: "HELI G Series Heavy Diesel Forklifts",
-    capacity: "2.5 to 25 Tons",
-    mastOrLift: "3,000 – 6,000 mm options",
+    title: "HELI G Series Diesel Forklifts",
+    capacity: "2.5T – 25T",
+    liftHeight: "3,000 – 6,000 mm",
     powertrain: "Industrial Diesel",
-    priceDisplay: "Request Quote",
+    priceSingle: "Request Quote",
     highlights: [
       "High-torque yard handling for timber, steel & containers",
       "Rugged drivetrain with accessible service points",
@@ -104,11 +107,11 @@ export const featuredSalesUnits: SalesUnitCard[] = [
     id: "heli-li-ion-heavy",
     brand: "HELI",
     condition: "New",
-    title: "HELI Heavy Lithium-Ion Electric Forklifts",
-    capacity: "2.5T to 25 Tons",
-    mastOrLift: "3,000 – 6,000 mm options",
-    powertrain: "Lithium-Ion Electric (Weatherproof)",
-    priceDisplay: "Request Quote",
+    title: "HELI Lithium-Ion Electric Forklifts",
+    capacity: "2.5T – 25T",
+    liftHeight: "3,000 – 6,000 mm",
+    powertrain: "Lithium-Ion (Weatherproof)",
+    priceSingle: "Request Quote",
     highlights: [
       "Zero tailpipe emissions for indoor warehouses & outdoor yards",
       "Fast charging suited to multi-shift 3PL operations",
@@ -121,11 +124,13 @@ export const featuredSalesUnits: SalesUnitCard[] = [
     id: "toyota-electric-lineup",
     brand: "Toyota",
     condition: "New / Refurbished / Used",
-    title: "Toyota 8FB / 8FBN / 8FBH / 7FB25 Electric Forklifts",
-    capacity: "1.5T to 3.5 Tons",
-    mastOrLift: "3,000 – 6,000 mm",
-    powertrain: "8FB15–25 · 8FBN15–30 · 8FBH25 · 7FB25",
-    priceDisplay: "NEW – Request Quote | USED – From SGD 14,000",
+    title: "Toyota 8FB / 8FBN / 7FB25 Electric",
+    capacity: "1.5T – 3.5T",
+    liftHeight: "3,000 – 6,000 mm",
+    powertrain: "4-Wheel Electric",
+    modelsLine: "8FB15/20/25 · 8FBN15/20/25/30 · 8FBH25 · 7FB25",
+    priceNew: "Request Quote",
+    priceUsed: "From SGD 14,000",
     highlights: [
       "System of Active Stability (SAS) & proven Toyota resale value",
       "Available new or selected from our maintained Singapore fleet",
@@ -138,11 +143,13 @@ export const featuredSalesUnits: SalesUnitCard[] = [
     id: "toyota-diesel-lineup",
     brand: "Toyota",
     condition: "New / Refurbished / Used",
-    title: "Toyota 8FD25–50 & 7FD25–50 Diesel Forklifts",
-    capacity: "2.5T to 12 Tons",
-    mastOrLift: "3,000 – 6,000 mm",
-    powertrain: "8FD25/30/45/50 · 7FD25/30/45/50",
-    priceDisplay: "NEW – Request Quote | USED – From SGD 12,000",
+    title: "Toyota 8FD & 7FD Diesel Forklifts",
+    capacity: "2.5T – 12T",
+    liftHeight: "3,000 – 6,000 mm",
+    powertrain: "Industrial Diesel",
+    modelsLine: "8FD25/30/45/50 · 7FD25/30/45/50",
+    priceNew: "Request Quote",
+    priceUsed: "From SGD 12,000",
     highlights: [
       "Deep ready stock of Toyota diesel units in Singapore",
       "4-stage workshop cleaning, repair, inspection & repainting",
@@ -155,11 +162,12 @@ export const featuredSalesUnits: SalesUnitCard[] = [
     id: "toyota-used-reach",
     brand: "Toyota",
     condition: "Refurbished / Used",
-    title: "Toyota 7FBR / 8FBR / 8FBRS / 8FBRE Reach Trucks",
-    capacity: "1.0T to 2.5 Tons",
-    mastOrLift: "Up to high-bay racking heights",
+    title: "Toyota 7FBR / 8FBR / 8FBRE Reach Trucks",
+    capacity: "1.0T – 2.5T",
+    liftHeight: "High-Bay Racking",
     powertrain: "Electric Reach Truck",
-    priceDisplay: "From SGD 8,500",
+    modelsLine: "7FBR · 8FBR · 8FBRS · 8FBRE",
+    priceSingle: "From SGD 8,500",
     highlights: [
       "Stand-on and sit-on narrow-aisle reach configurations",
       "Workshop-tested hydraulics, mast chains & steering",

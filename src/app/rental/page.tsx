@@ -1,11 +1,12 @@
 import React from "react";
 import Image from "next/image";
-import { ArrowUpRight, CheckCircle2 } from "lucide-react";
+import { ArrowUpRight } from "lucide-react";
 import { buildWhatsAppUrl, siteConfig } from "@/data/site";
 import { mediaAssets } from "@/data/media";
 import { liveRentalRatesSnapshot, rentalBenefits, rentalCategories } from "@/data/rental";
 import { buildBreadcrumbJsonLd, buildPageMetadata } from "@/lib/seo";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
+import { RentalCard } from "@/components/RentalCard";
 
 export const metadata = buildPageMetadata({
   title: "Forklift Rental Singapore | Diesel, Electric & Reach Trucks",
@@ -91,73 +92,9 @@ export default function RentalPage() {
           </div>
 
           <div className="grid gap-8 md:grid-cols-2">
-            {rentalCategories.map((cat) => {
-              const media = mediaAssets[cat.imageKey];
-              return (
-                <article
-                  key={cat.id}
-                  id={cat.id}
-                  className="flex flex-col justify-between overflow-hidden rounded-xl border border-[#D6E0E8] bg-white"
-                >
-                  <div>
-                    <div className="relative aspect-[16/10] overflow-hidden bg-[#F4F7F9]">
-                      <Image
-                        src={media.src}
-                        alt={media.alt}
-                        fill
-                        sizes="(max-width: 768px) 100vw, 600px"
-                        className="object-cover"
-                      />
-                    </div>
-                    <div className="space-y-3 p-6">
-                      <div className="flex flex-wrap items-center justify-between gap-2 text-xs font-bold uppercase tracking-wider">
-                        <span className="text-[#2F6B48]">{cat.capacityRange}</span>
-                        <span className="text-[#01456A]">{cat.environment}</span>
-                      </div>
-                      <h3 className="font-display text-2xl font-bold text-[#111418]">
-                        {cat.title}
-                      </h3>
-                      <p className="text-sm leading-relaxed text-[#374151]">
-                        {cat.summary}
-                      </p>
-                      <ul className="space-y-1.5 pt-1 text-sm text-[#374151]">
-                        {cat.specs.map((spec) => (
-                          <li key={spec} className="flex items-start gap-2">
-                            <CheckCircle2
-                              className="mt-0.5 h-4 w-4 shrink-0 text-[#2F6B48]"
-                              aria-hidden="true"
-                            />
-                            <span>{spec}</span>
-                          </li>
-                        ))}
-                      </ul>
-                    </div>
-                  </div>
-                  <div className="flex flex-wrap items-center justify-between gap-3 border-t border-[#D6E0E8] bg-[#F4F7F9] px-6 py-3.5 text-xs font-bold">
-                    <a
-                      href={buildWhatsAppUrl(
-                        siteConfig.contacts.primaryWhatsappDigits,
-                        `Hi Alpha Forklifts, I would like to rent a ${cat.title}.`
-                      )}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="text-[#01456A] hover:underline"
-                    >
-                      WhatsApp to Book →
-                    </a>
-                    <a
-                      href={cat.storeCategoryUrl}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="inline-flex items-center gap-1 text-[#2F6B48] hover:underline"
-                    >
-                      <span>View Units in Online Store</span>
-                      <ArrowUpRight className="h-3.5 w-3.5" aria-hidden="true" />
-                    </a>
-                  </div>
-                </article>
-              );
-            })}
+            {rentalCategories.map((cat) => (
+              <RentalCard key={cat.id} cat={cat} variant="detailed" />
+            ))}
           </div>
         </div>
       </section>

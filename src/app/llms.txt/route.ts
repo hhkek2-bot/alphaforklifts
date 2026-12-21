@@ -42,9 +42,12 @@ export async function GET() {
     ),
     "",
     "## Featured Sales Units",
-    ...featuredSalesUnits.map(
-      (u) => `- ${u.title} (${u.brand}, ${u.condition}, ${u.capacity}, ${u.priceDisplay})`
-    ),
+    ...featuredSalesUnits.map((u) => {
+      const priceLabel = u.priceSingle
+        ? u.priceSingle
+        : `New: ${u.priceNew} | Used: ${u.priceUsed}`;
+      return `- ${u.title} (${u.brand}, ${u.condition}, ${u.capacity}, ${priceLabel})`;
+    }),
     "",
     "## Buyer Guides",
     ...blogArticles.map((a) => `- ${a.title}: ${SITE_URL}/blog/${a.slug}/`),

@@ -24,12 +24,12 @@ export const rentalCategories: RentalCategory[] = [
   {
     id: "diesel-forklift",
     title: "Diesel Counterbalance Forklifts",
-    capacityRange: "1.5T to 25 Tons",
-    environment: "Outdoor Yards, Container Loading & Heavy Industry",
+    capacityRange: "1.5T – 25T",
+    environment: "Outdoor Yards & Container Loading",
     summary:
-      "Heavy-duty diesel forklifts including Toyota 8FD, HELI, Mitsubishi, Komatsu, and Nissan models for yard work, container stuffing, and continuous outdoor shifts.",
+      "Heavy-duty diesel forklifts including Toyota 8FD, HELI, Mitsubishi, Komatsu, and Nissan models for yard work, container stuffing, and continuous shifts.",
     specs: [
-      "Lifting capacities from 1.5 ton to 25 tons",
+      "Lifting capacities from 1.5T to 25T",
       "Standard 3m to 6m high-mast & container-mast options",
       "Side-shifter, fork extensions & safety packages available",
     ],
@@ -40,10 +40,10 @@ export const rentalCategories: RentalCategory[] = [
   {
     id: "electric-forklift",
     title: "Electric Counterbalance Forklifts",
-    capacityRange: "1.5 to 25 Tons (incl. 3-Wheeler up to 2T)",
-    environment: "3PL Warehouses, Food/Pharma & Indoor Manufacturing",
+    capacityRange: "1.5T – 25T · 3-Wheel up to 2T",
+    environment: "3PL Warehouses & Weatherproof Yards",
     summary:
-      "Zero-emission 4-wheel and compact 3-wheel electric forklifts from Toyota, HELI, and AntOn by Jungheinrich for clean indoor logistics and weatherproof yard operations.",
+      "Zero-emission 4-wheel and compact 3-wheel electric forklifts from Toyota, HELI, and AntOn by Jungheinrich for clean indoor logistics and outdoor yards.",
     specs: [
       "Electric counterbalance 1.5T to 25T · 3-wheel electric up to 2T",
       "Lead-acid traction or opportunity-charge Lithium-Ion options",
@@ -55,13 +55,13 @@ export const rentalCategories: RentalCategory[] = [
   },
   {
     id: "reach-truck",
-    title: "Electric Reach Trucks (Stand-On & Sit-On)",
+    title: "Electric Reach Trucks",
     capacityRange: "Stand-On up to 3T · Sit-On up to 2.5T",
-    environment: "High-Bay Selective Racking & 3PL Distribution Centres",
+    environment: "High-Bay Racking & 3PL Centres",
     summary:
       "Stand-on and sit-on electric reach trucks built for high-density pallet racking, narrow aisles, and multi-tier warehouse retrieval.",
     specs: [
-      "Stand-on reach trucks up to 3 tons · Sit-on up to 2.5 tons",
+      "Stand-on reach trucks up to 3T · Sit-on up to 2.5T",
       "High-mast elevation for multi-level warehouse racking",
       "Toyota 7FBR / 8FBR / 8FBRS / 8FBRE & Komatsu units in fleet",
     ],
@@ -72,13 +72,13 @@ export const rentalCategories: RentalCategory[] = [
   {
     id: "electric-stacker",
     title: "Electric Stackers & Pallet Trucks",
-    capacityRange: "Up to 1.4–1.5 Tons",
-    environment: "Mezzanines, Retail Storerooms & Light Racking",
+    capacityRange: "Up to 1.4T – 1.5T",
+    environment: "Mezzanines & Light Racking",
     summary:
       "Compact pedestrian stackers and electric pallet trucks for confined loading bays, goods lifts, and short-run pallet movement.",
     specs: [
-      "Electric stackers up to 1.4 tons",
-      "Tight footprint for tight corridors and cargo lifts",
+      "Electric stackers up to 1.4T",
+      "Tight footprint for corridors and cargo lifts",
       "Simple plug-in charging for daily warehouse turns",
     ],
     imageKey: "stackerStudio",
@@ -88,8 +88,8 @@ export const rentalCategories: RentalCategory[] = [
   {
     id: "scissor-lift",
     title: "Electric Scissor Lifts",
-    capacityRange: "Lifting up to 16m",
-    environment: "Warehouse Fit-Out, M&E Maintenance & Facade Work",
+    capacityRange: "Lift Height up to 16m",
+    environment: "Warehouse Fit-Out & M&E Works",
     summary:
       "Vertical aerial work platforms (including Haulotte and Genie units) for warehouse lighting, racking inspection, ducting, and M&E installation.",
     specs: [
@@ -103,13 +103,13 @@ export const rentalCategories: RentalCategory[] = [
   },
   {
     id: "double-deep-pantograph",
-    title: "HELI Lithium-Ion G Series Double Deep / Pantograph",
-    capacityRange: "1.45 – 2 Tons · Lift 6,860 – 10,700 mm",
-    environment: "High-Density Double-Deep Racking & Narrow-Aisle 3PLs",
+    title: "HELI Double Deep / Pantograph",
+    capacityRange: "1.45T – 2T · Lift 6,860 – 10,700 mm",
+    environment: "Double-Deep Racking & 3PLs",
     summary:
-      "HELI Lithium-Ion G Series narrow-aisle double-deep pantograph reach trucks engineered for 1.45–2 ton deep-reach pallet storage up to 10.7 metres.",
+      "HELI Lithium-Ion G Series narrow-aisle double-deep pantograph reach trucks engineered for 1.45T–2T deep-reach pallet storage up to 10.7 metres.",
     specs: [
-      "1.45 to 2 ton capacity · Lifting height 6,860 – 10,700 mm",
+      "1.45T to 2T capacity · Lifting height 6,860 – 10,700 mm",
       "Scissor pantograph reach mechanism for double-deep racking",
       "Zero-maintenance Lithium-Ion battery for multi-shift 3PL use",
     ],

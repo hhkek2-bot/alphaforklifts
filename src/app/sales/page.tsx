@@ -1,11 +1,12 @@
 import React from "react";
 import Image from "next/image";
-import { ArrowUpRight, CheckCircle2, RefreshCw } from "lucide-react";
+import { ArrowUpRight, RefreshCw } from "lucide-react";
 import { buildWhatsAppUrl, siteConfig } from "@/data/site";
 import { mediaAssets } from "@/data/media";
 import { featuredSalesUnits, tradeInHighlights } from "@/data/sales";
 import { buildBreadcrumbJsonLd, buildPageMetadata } from "@/lib/seo";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
+import { SalesCard } from "@/components/SalesCard";
 
 export const metadata = buildPageMetadata({
   title: "New & Used Forklift Sales Singapore | Toyota, HELI & AntOn",
@@ -92,77 +93,9 @@ export default function SalesPage() {
           </div>
 
           <div className="grid gap-8 sm:grid-cols-2 lg:grid-cols-3">
-            {featuredSalesUnits.map((unit) => {
-              const media = mediaAssets[unit.imageKey];
-              return (
-                <article
-                  key={unit.id}
-                  className="flex flex-col justify-between overflow-hidden rounded-xl border border-[#D6E0E8] bg-white"
-                >
-                  <div>
-                    <div className="relative aspect-[16/10] overflow-hidden bg-[#F4F7F9]">
-                      <Image
-                        src={media.src}
-                        alt={media.alt}
-                        fill
-                        sizes="(max-width: 768px) 100vw, 400px"
-                        className="object-cover"
-                      />
-                    </div>
-                    <div className="space-y-3 p-6">
-                      <div className="flex items-center justify-between gap-2 text-xs font-bold uppercase tracking-wider">
-                        <span className="text-[#01456A]">{unit.brand}</span>
-                        <span className="rounded bg-[#F4F7F9] px-2 py-0.5 text-[#374151]">
-                          {unit.condition}
-                        </span>
-                      </div>
-                      <h3 className="font-display text-xl font-bold text-[#111418]">
-                        {unit.title}
-                      </h3>
-                      <p className="text-sm font-medium text-[#525D6B] tabular-nums">
-                        Capacity: {unit.capacity} · Lift: {unit.mastOrLift}
-                      </p>
-                      <p className="font-display text-lg font-extrabold text-[#01456A] tabular-nums">
-                        {unit.priceDisplay}
-                      </p>
-                      <ul className="space-y-1.5 pt-1 text-sm text-[#374151]">
-                        {unit.highlights.map((h) => (
-                          <li key={h} className="flex items-start gap-2">
-                            <CheckCircle2
-                              className="mt-0.5 h-4 w-4 shrink-0 text-[#2F6B48]"
-                              aria-hidden="true"
-                            />
-                            <span>{h}</span>
-                          </li>
-                        ))}
-                      </ul>
-                    </div>
-                  </div>
-                  <div className="flex items-center justify-between border-t border-[#D6E0E8] bg-[#F4F7F9] px-6 py-3.5 text-xs font-bold">
-                    <a
-                      href={buildWhatsAppUrl(
-                        siteConfig.contacts.primaryWhatsappDigits,
-                        `Hi Alpha Forklifts, please send quotation and availability for ${unit.title}.`
-                      )}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="text-[#01456A] hover:underline"
-                    >
-                      WhatsApp for Quote →
-                    </a>
-                    <a
-                      href={unit.storeUrl}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="inline-flex items-center gap-1 text-[#2F6B48] hover:underline"
-                    >
-                      <span>Store Stock</span>
-                      <ArrowUpRight className="h-3.5 w-3.5" aria-hidden="true" />
-                    </a>
-                  </div>
-                </article>
-              );
-            })}
+            {featuredSalesUnits.map((unit) => (
+              <SalesCard key={unit.id} unit={unit} variant="detailed" />
+            ))}
           </div>
         </div>
       </section>

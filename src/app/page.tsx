@@ -10,6 +10,8 @@ import { servicePillars } from "@/data/services";
 import { blogArticles, homeFaqs } from "@/data/faqs";
 import { buildFaqJsonLd, buildPageMetadata } from "@/lib/seo";
 import { FaqAccordion } from "@/components/FaqAccordion";
+import { RentalCard } from "@/components/RentalCard";
+import { SalesCard } from "@/components/SalesCard";
 
 export const metadata = buildPageMetadata({
   title: "Alpha Forklifts Singapore | Forklift Rental, Sales & Servicing",
@@ -131,56 +133,9 @@ export default function HomePage() {
           </div>
 
           <div className="mt-9 grid gap-7 sm:grid-cols-2 lg:grid-cols-3">
-            {rentalCategories.map((cat) => {
-              const media = mediaAssets[cat.imageKey];
-              return (
-                <div
-                  key={cat.id}
-                  className="flex flex-col justify-between overflow-hidden rounded-xl border border-[#D6E0E8] bg-white"
-                >
-                  <div>
-                    <div className="relative aspect-[16/10] overflow-hidden bg-[#F4F7F9]">
-                      <Image
-                        src={media.src}
-                        alt={media.alt}
-                        fill
-                        loading="eager"
-                        sizes="(max-width: 768px) 100vw, 400px"
-                        className="object-cover"
-                      />
-                    </div>
-                    <div className="space-y-2 p-5">
-                      <p className="text-xs font-bold uppercase tracking-wider text-[#2F6B48]">
-                        {cat.capacityRange}
-                      </p>
-                      <h3 className="font-display text-xl font-bold text-[#111418]">
-                        {cat.title}
-                      </h3>
-                      <p className="text-sm leading-relaxed text-[#525D6B]">
-                        {cat.summary}
-                      </p>
-                    </div>
-                  </div>
-                  <div className="flex items-center justify-between border-t border-[#D6E0E8] px-5 py-3 text-xs font-bold">
-                    <Link
-                      href={`/rental/#${cat.id}`}
-                      className="text-[#01456A] hover:underline"
-                    >
-                      Specs &amp; Details →
-                    </Link>
-                    <a
-                      href={cat.storeCategoryUrl}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="inline-flex items-center gap-1 text-[#2F6B48] hover:underline"
-                    >
-                      <span>Check Store</span>
-                      <ArrowUpRight className="h-3.5 w-3.5" aria-hidden="true" />
-                    </a>
-                  </div>
-                </div>
-              );
-            })}
+            {rentalCategories.map((cat) => (
+              <RentalCard key={cat.id} cat={cat} variant="compact" />
+            ))}
           </div>
 
           <div className="mt-10 grid gap-6 rounded-xl border border-[#D6E0E8] bg-[#F4F7F9] p-6 md:grid-cols-3">
@@ -235,61 +190,9 @@ export default function HomePage() {
           </div>
 
           <div className="mt-9 grid gap-7 sm:grid-cols-2 lg:grid-cols-3">
-            {highlightSales.map((unit) => {
-              const media = mediaAssets[unit.imageKey];
-              return (
-                <div
-                  key={unit.id}
-                  className="flex flex-col justify-between overflow-hidden rounded-xl border border-[#D6E0E8] bg-white"
-                >
-                  <div>
-                    <div className="relative aspect-[16/10] overflow-hidden bg-[#F4F7F9]">
-                      <Image
-                        src={media.src}
-                        alt={media.alt}
-                        fill
-                        loading="eager"
-                        sizes="(max-width: 768px) 100vw, 400px"
-                        className="object-cover"
-                      />
-                    </div>
-                    <div className="space-y-2 p-5">
-                      <div className="flex items-center justify-between gap-2 text-xs font-bold uppercase tracking-wider">
-                        <span className="text-[#01456A]">{unit.brand}</span>
-                        <span className="rounded bg-[#F4F7F9] px-2 py-0.5 text-[#374151]">
-                          {unit.condition}
-                        </span>
-                      </div>
-                      <h3 className="font-display text-xl font-bold text-[#111418]">
-                        {unit.title}
-                      </h3>
-                      <p className="text-sm text-[#525D6B] tabular-nums">
-                        {unit.capacity} · {unit.mastOrLift} · {unit.powertrain}
-                      </p>
-                      <p className="pt-1 font-display text-lg font-extrabold text-[#01456A] tabular-nums">
-                        {unit.priceDisplay}
-                      </p>
-                    </div>
-                  </div>
-                  <div className="flex items-center justify-between border-t border-[#D6E0E8] px-5 py-3 text-xs font-bold">
-                    <Link href="/sales/" className="text-[#01456A] hover:underline">
-                      Full Specs →
-                    </Link>
-                    <a
-                      href={buildWhatsAppUrl(
-                        siteConfig.contacts.primaryWhatsappDigits,
-                        `Hi Alpha Forklifts, I would like a quote for ${unit.title}.`
-                      )}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="text-[#2F6B48] hover:underline"
-                    >
-                      WhatsApp Quote →
-                    </a>
-                  </div>
-                </div>
-              );
-            })}
+            {highlightSales.map((unit) => (
+              <SalesCard key={unit.id} unit={unit} variant="compact" />
+            ))}
           </div>
         </div>
       </section>
