@@ -10,18 +10,18 @@
 - **Domain:** `https://alphaforklifts.com` (configurable via `NEXT_PUBLIC_SITE_URL`)
 - **Verified Address (Exact NAP):** `7 Yishun Industrial Street 1, #01-34, Singapore 768162`
 - **Verified Contacts:**
-  - **Office Landlines:** `+65 6909 8370`, `+65 6909 8371`, `+65 6909 8372`
+  - **Office Landlines:** `+65 6909 8371` (primary hero/call line), `+65 6909 8370`, `+65 6909 8372`
   - **Primary WhatsApp & Mobile:** `+65 8683 7138` (`https://wa.me/6586837138`)
-  - **Additional Mobile Lines:** `+65 9878 2189`, `+65 9092 6073`
+  - **Additional Mobile Lines:** `+65 8811 7383`, `+65 9092 6073`
   - **Email:** `sales@alphaforklifts.com`
-  - **Operating Hours:** `Mon–Fri: 9:00am – 6:00pm · Sat: 9:00am – 1:00pm · Closed: Sun & Public Holidays`
+  - **Operating Hours:** `Mon–Fri: 8:30am – 5:30pm · Sat: 8:30am – 1:00pm · Closed: Sun & Public Holidays`
   - **Certification (Verified on existing site):** `bizSAFE Level 3`
 - **Antbuildz AI Webstore & Live Chat (Already Live — Do Not Modify Store):**
   - **Online Store:** `https://onstore.alphaforklifts.com/` (Sales view: `https://onstore.alphaforklifts.com/buy`)
   - **AI Agent ID:** `69ed8a526b52d84588c5c309` (`Alpha Forklifts Assistant`)
   - **AI Embed URL:** `https://onstore.alphaforklifts.com/ai/embed?agent=69ed8a526b52d84588c5c309&embed=1`
 - **Commercial Positioning & Brand Accuracy:**
-  - **Core Business:** Forklift & Material Handling Rental (diesel forklifts up to 12 tons, electric forklifts up to 7 tons, electric reach trucks up to 3 tons, sit-on reach trucks up to 2.5 tons, 3-wheel electric up to 1.8 tons, electric stackers up to 1.4 tons, telehandlers, boom lifts, scissor lifts up to 16m).
+  - **Core Business:** Forklift & Material Handling Rental (diesel forklifts 1.5T to 25 tons, electric forklifts 1.5T to 25 tons incl. 3-wheel up to 2T, electric reach trucks stand-on up to 3T & sit-on up to 2.5T, HELI Lithium-Ion G Series Double Deep / Pantograph 1.45–2T up to 10,700mm, electric stackers up to 1.4T, scissor lifts up to 16m). Do NOT list Nichiyu, Telehandlers, or Boom Lifts.
   - **Strategic Growth Focus:** New & Used Forklift Sales + Used Equipment Trade-In ("Approved Trucks" 4-stage reconditioning).
   - **Three Core Brands:** **Toyota** (extensive owned rental & pre-owned sales fleet — NEVER claim authorized Toyota distributorship), **HELI** (new & heavy diesel/lithium-ion forklifts), **AntOn by Jungheinrich** (electric pallet trucks, stackers, 4-wheel counterbalance forklifts — verified on existing site as Authorised Partner for Jungheinrich; confirm exact distributor wording with client before launch).
 - **Zero-Fabrication Guardrail:**

@@ -7,7 +7,7 @@ import { Breadcrumbs } from "@/components/Breadcrumbs";
 export const metadata = buildPageMetadata({
   title: "Contact Yishun Office & WhatsApp Desk",
   description:
-    "Contact Alpha Forklifts Pte. Ltd. at 7 Yishun Industrial Street 1 #01-34, Singapore 768162. WhatsApp +65 8683 7138 or call +65 6909 8370.",
+    "Contact Alpha Forklifts Pte. Ltd. at 7 Yishun Industrial Street 1 #01-34, Singapore 768162. WhatsApp +65 8683 7138 or call +65 6909 8371.",
   path: "/contact/",
 });
 

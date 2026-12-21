@@ -24,32 +24,34 @@ export const rentalCategories: RentalCategory[] = [
   {
     id: "diesel-forklift",
     title: "Diesel Counterbalance Forklifts",
-    capacityRange: "1.5T to 12 Tons",
+    capacityRange: "1.5T to 25 Tons",
     environment: "Outdoor Yards, Container Loading & Heavy Industry",
     summary:
-      "Heavy-duty diesel forklifts including Toyota 7FD/8FD, Mitsubishi, Komatsu, Nissan, and HELI models for yard work, container stuffing, and continuous outdoor shifts.",
+      "Heavy-duty diesel forklifts including Toyota 8FD, HELI, Mitsubishi, Komatsu, and Nissan models for yard work, container stuffing, and continuous outdoor shifts.",
     specs: [
-      "Lifting capacities up to 12 tons",
+      "Lifting capacities from 1.5 ton to 25 tons",
       "Standard 3m to 6m high-mast & container-mast options",
       "Side-shifter, fork extensions & safety packages available",
     ],
     imageKey: "toyotaDiesel8fd30",
-    storeCategoryUrl: "https://onstore.alphaforklifts.com/equipments/diesel_forklift",
+    storeCategoryUrl:
+      "https://onstore.alphaforklifts.com/equipments/diesel_forklift",
   },
   {
     id: "electric-forklift",
     title: "Electric Counterbalance Forklifts",
-    capacityRange: "1.5T to 7 Tons (incl. 3-Wheel up to 1.8T)",
+    capacityRange: "1.5 to 25 Tons (incl. 3-Wheeler up to 2T)",
     environment: "3PL Warehouses, Food/Pharma & Indoor Manufacturing",
     summary:
-      "Zero-emission 4-wheel and compact 3-wheel electric forklifts from Toyota, Nichiyu, HELI, and AntOn by Jungheinrich for clean indoor logistics.",
+      "Zero-emission 4-wheel and compact 3-wheel electric forklifts from Toyota, HELI, and AntOn by Jungheinrich for clean indoor logistics and weatherproof yard operations.",
     specs: [
-      "4-wheel electric up to 7 tons · 3-wheel electric up to 1.8 tons",
+      "Electric counterbalance 1.5T to 25T · 3-wheel electric up to 2T",
       "Lead-acid traction or opportunity-charge Lithium-Ion options",
       "Low noise and tight turning radius for indoor aisles",
     ],
     imageKey: "toyotaElectric8fbn25",
-    storeCategoryUrl: "https://onstore.alphaforklifts.com/equipments/electric_forklift",
+    storeCategoryUrl:
+      "https://onstore.alphaforklifts.com/equipments/electric_forklift",
   },
   {
     id: "reach-truck",
@@ -61,10 +63,11 @@ export const rentalCategories: RentalCategory[] = [
     specs: [
       "Stand-on reach trucks up to 3 tons · Sit-on up to 2.5 tons",
       "High-mast elevation for multi-level warehouse racking",
-      "Toyota 6FBR/7FBR/8FBRS & Komatsu units in fleet",
+      "Toyota 7FBR / 8FBR / 8FBRS / 8FBRE & Komatsu units in fleet",
     ],
     imageKey: "reachTruckStudio",
-    storeCategoryUrl: "https://onstore.alphaforklifts.com/equipments/reach_truck",
+    storeCategoryUrl:
+      "https://onstore.alphaforklifts.com/equipments/reach_truck",
   },
   {
     id: "electric-stacker",
@@ -79,7 +82,8 @@ export const rentalCategories: RentalCategory[] = [
       "Simple plug-in charging for daily warehouse turns",
     ],
     imageKey: "stackerStudio",
-    storeCategoryUrl: "https://onstore.alphaforklifts.com/equipments/electric_stacker",
+    storeCategoryUrl:
+      "https://onstore.alphaforklifts.com/equipments/electric_stacker",
   },
   {
     id: "scissor-lift",
@@ -94,22 +98,24 @@ export const rentalCategories: RentalCategory[] = [
       "Daily, weekly, and project-term rental terms",
     ],
     imageKey: "scissorLiftYard",
-    storeCategoryUrl: "https://onstore.alphaforklifts.com/equipments/electric_scissor_lift",
+    storeCategoryUrl:
+      "https://onstore.alphaforklifts.com/equipments/electric_scissor_lift",
   },
   {
-    id: "telehandler-boom",
-    title: "Telehandlers & Articulated Boom Lifts",
-    capacityRange: "All-Terrain Reach & Aerial Off-Road",
-    environment: "Construction Sites, Yards & Hard-to-Reach Elevations",
+    id: "double-deep-pantograph",
+    title: "HELI Lithium-Ion G Series Double Deep / Pantograph",
+    capacityRange: "1.45 – 2 Tons · Lift 6,860 – 10,700 mm",
+    environment: "High-Density Double-Deep Racking & Narrow-Aisle 3PLs",
     summary:
-      "Telescopic handlers and articulated boom lifts for rough-terrain material placement, structural steelwork, and over-obstacle access.",
+      "HELI Lithium-Ion G Series narrow-aisle double-deep pantograph reach trucks engineered for 1.45–2 ton deep-reach pallet storage up to 10.7 metres.",
     specs: [
-      "All-terrain reach with pallet forks or boom baskets",
-      "Ideal for construction and open-yard logistics",
-      "Delivered across Singapore by low-loader",
+      "1.45 to 2 ton capacity · Lifting height 6,860 – 10,700 mm",
+      "Scissor pantograph reach mechanism for double-deep racking",
+      "Zero-maintenance Lithium-Ion battery for multi-shift 3PL use",
     ],
-    imageKey: "telehandlerStudio",
-    storeCategoryUrl: "https://onstore.alphaforklifts.com/equipments/standard_telehandler",
+    imageKey: "heliDoubleDeepReach",
+    storeCategoryUrl:
+      "https://onstore.alphaforklifts.com/equipments/reach_truck",
   },
 ];
 
@@ -139,11 +145,11 @@ export const liveRentalRatesSnapshot: LiveStoreRentalUnit[] = [
     storeUrl: "https://onstore.alphaforklifts.com/equipments/electric_forklift",
   },
   {
-    model: "2008 Toyota 6FBR15 Reach Truck (1.5T)",
+    model: "Toyota 8FBR15 Reach Truck (1.5T)",
     category: "Reach Truck",
-    dailySgd: "SGD 600",
-    weeklySgd: "SGD 750",
-    monthlySgd: "SGD 950",
+    dailySgd: "Request Quote",
+    weeklySgd: "Request Quote",
+    monthlySgd: "Request Quote",
     storeUrl: "https://onstore.alphaforklifts.com/equipments/reach_truck",
   },
   {
@@ -155,12 +161,12 @@ export const liveRentalRatesSnapshot: LiveStoreRentalUnit[] = [
     storeUrl: "https://onstore.alphaforklifts.com/equipments/diesel_forklift",
   },
   {
-    model: "2021 DynaTec EST152 Electric Stacker",
-    category: "Electric Stacker",
-    dailySgd: "SGD 350",
-    weeklySgd: "SGD 500",
-    monthlySgd: "SGD 750",
-    storeUrl: "https://onstore.alphaforklifts.com/equipments/stacker",
+    model: "HELI CPD35 – 3.5 Ton Lithium-Ion Battery Forklift",
+    category: "Lithium-Ion Electric Forklift",
+    dailySgd: "Request Quote",
+    weeklySgd: "Request Quote",
+    monthlySgd: "Request Quote",
+    storeUrl: "https://onstore.alphaforklifts.com/equipments/electric_forklift",
   },
 ];
 

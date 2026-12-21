@@ -25,7 +25,7 @@ export function MobileStickyBar() {
           <span>WhatsApp</span>
         </a>
         <a
-          href={siteConfig.contacts.officePhones[0].href}
+          href={siteConfig.contacts.primaryOfficeHref}
           className="flex min-h-[52px] items-center justify-center gap-1.5 px-2 text-xs font-bold text-[#01456A]"
         >
           <Phone className="h-4 w-4 shrink-0" aria-hidden="true" />

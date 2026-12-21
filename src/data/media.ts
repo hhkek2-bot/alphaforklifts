@@ -80,7 +80,7 @@ export const mediaAssets = {
   },
   heliDiesel7t: {
     src: "/images/alpha/heli-diesel-7t.webp",
-    alt: "HELI G3 Series 7-ton heavy diesel forklift",
+    alt: "HELI G Series heavy diesel forklift",
     width: 1200,
     height: 750,
   },
@@ -137,6 +137,12 @@ export const mediaAssets = {
     alt: "Articulated aerial boom lift for high-reach site work",
     width: 800,
     height: 500,
+  },
+  heliDoubleDeepReach: {
+    src: "/images/alpha/heli-double-deep-reach.webp",
+    alt: "HELI Lithium-Ion G Series Double Deep pantograph electric reach truck in high-bay warehouse",
+    width: 1200,
+    height: 750,
   },
   scissorLiftYard: {
     src: "/images/alpha/scissor-lift-yard.webp",

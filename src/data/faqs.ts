@@ -31,12 +31,12 @@ export const homeFaqs: FaqItem[] = [
   {
     question: "Does Alpha Forklifts focus on forklift rental or sales in Singapore?",
     answer:
-      "Both. Forklift rental remains our core operation—supplying short-term and long-term fleets to 3PLs, warehouses, and industrial plants across Singapore—while we also supply new HELI and AntOn by Jungheinrich forklifts, refurbished Toyota units, and used equipment trade-ins.",
+      "Both. Forklift rental remains our core operation—supplying short-term and long-term fleets to 3PLs, warehouses, and industrial plants across Singapore—while we also supply new HELI and AntOn by Jungheinrich forklifts, new and refurbished Toyota units, and used equipment trade-ins.",
   },
   {
     question: "Which main forklift brands do you carry for rental and purchase?",
     answer:
-      "Our three core brands are Toyota (extensive owned rental and refurbished pre-owned fleet), HELI (new diesel and lithium-ion forklifts), and AntOn by Jungheinrich (Authorised Jungheinrich Partner for lithium-ion pallet trucks, stackers, and counterbalance trucks). We also service and trade Mitsubishi, Komatsu, Nissan, Nichiyu, TCM, Hyster, Manitou, Genie, and JLG.",
+      "Our three core brands are Toyota (extensive owned rental and sales fleet including 8FD/8FB/8FBN/8FBR and 8FBP order pickers), HELI (new G Series diesel and weatherproof Lithium-Ion forklifts up to 25 tons, plus Double Deep / Pantograph reach trucks), and AntOn by Jungheinrich (Authorised Jungheinrich Partner for lithium-ion pallet trucks, stackers, and counterbalance trucks). We also service and trade Mitsubishi, Komatsu, Nissan, TCM, Hyster, Genie, and JLG.",
   },
   {
     question: "Can I check live forklift rental rates and available used units online?",
@@ -61,19 +61,39 @@ export const blogArticles: BlogArticle[] = [
     category: "Buyer Guide",
     title: "Diesel vs Electric Forklift in Singapore: How to Choose for Your Site",
     metaDescription:
-      "Compare diesel and lithium-ion or lead-acid electric forklifts in Singapore by indoor air quality, yard terrain, shift hours, and running cost.",
+      "Compare diesel (1.5T–25T) and lithium-ion or lead-acid electric forklifts in Singapore by indoor air quality, yard terrain, shift hours, and cost.",
     publishedAt: "2026-12-01",
     readTime: "4 min read",
     imageKey: "toyotaLineup",
     directAnswer:
-      "Choose an electric forklift (such as Toyota 8FBN, HELI Lithium-Ion, or AntOn by Jungheinrich) for indoor warehouses, 3PLs, and food or clean manufacturing where zero fumes and tight turning matter. Choose a diesel forklift (1.5T to 12T) for open yards, container stuffing, and uneven outdoor ramps.",
+      "Choose an electric forklift (such as Toyota 8FBN, HELI Lithium-Ion, or AntOn by Jungheinrich) for indoor warehouses, 3PLs, and weatherproof yard operations where zero fumes and tight turning matter. Choose a diesel forklift (1.5T to 25 Tons) for heavy yards, container stuffing, and continuous outdoor shifts.",
     table: {
-      headers: ["Factor", "Diesel Counterbalance (1.5T–12T)", "Electric / Lithium-Ion (1.5T–7T)"],
+      headers: [
+        "Factor",
+        "Diesel Counterbalance (1.5T – 25 Tons)",
+        "Lead-Acid / Lithium-Ion Battery (1.5T – 25 Tons)",
+      ],
       rows: [
-        ["Primary Environment", "Outdoor yards, loading bays, heavy timber/steel", "Indoor 3PL warehouses, cleanrooms, cold/sheltered bays"],
-        ["Emissions & Noise", "Exhaust emissions & engine noise (outdoor ventilated)", "Zero tailpipe emissions & low indoor operating noise"],
-        ["Refuelling / Charging", "Instant diesel refill for continuous heavy outdoor use", "Lithium-Ion opportunity charging during operator breaks"],
-        ["Routine Maintenance", "Engine oil, filters, radiator, exhaust & fuel system", "Fewer wear fluids; check brakes, mast, tyres & battery"],
+        [
+          "Primary Environment",
+          "Outdoor yards, loading bays, heavy timber/steel",
+          "Indoor 3PL warehouses, cleanrooms & weatherproof outdoor yards",
+        ],
+        [
+          "Emissions & Noise",
+          "Exhaust emissions & engine noise (outdoor ventilated)",
+          "Zero tailpipe emissions & low indoor operating noise",
+        ],
+        [
+          "Refuelling / Charging",
+          "Instant diesel refill for continuous heavy outdoor use",
+          "Lithium-Ion opportunity charging during operator breaks",
+        ],
+        [
+          "Routine Maintenance",
+          "Engine oil, filters, radiator, exhaust & fuel system",
+          "Fewer wear fluids; check brakes, mast, tyres & battery",
+        ],
       ],
     },
     sections: [
@@ -81,7 +101,7 @@ export const blogArticles: BlogArticle[] = [
         heading: "1. Match Powertrain to Indoor Ventilation and Floor Type",
         paragraphs: [
           "In enclosed Singapore warehouses and 3PL logistics hubs, diesel exhaust quickly builds up fumes and heat. Electric counterbalance trucks and reach trucks remove tailpipe emissions completely and pair cleanly with non-marking tyres.",
-          "For open construction yards, steel stockists, and heavy container loading above 5 tons, diesel forklifts still offer strong continuous gradeability and weather resilience.",
+          "For open construction yards, steel stockists, and heavy container or machinery lifts up to 25 tons, diesel and weatherproof heavy Lithium-Ion forklifts both deliver strong continuous gradeability.",
         ],
       },
       {
@@ -110,12 +130,32 @@ export const blogArticles: BlogArticle[] = [
     directAnswer:
       "Rent a forklift when your warehouse volume fluctuates, you hold a fixed-term 3PL contract, or you want maintenance bundled into one monthly operating expense. Buy a new HELI, AntOn by Jungheinrich, or refurbished Toyota unit when daily utilisation is steady over 3+ years and you want asset ownership.",
     table: {
-      headers: ["Decision Criteria", "Short / Long-Term Rental", "Buy New or Refurbished Truck"],
+      headers: [
+        "Decision Criteria",
+        "Short / Long-Term Rental",
+        "Buy New or Refurbished Truck",
+      ],
       rows: [
-        ["Capital Outlay", "Low upfront cost; predictable daily, weekly, or monthly fee", "Capital purchase (lower entry on refurbished Toyota units)"],
-        ["Seasonal Peaks & Breakdowns", "Add or swap units fast without idle yard assets", "Fixed fleet capacity unless supplemented by rental"],
-        ["Maintenance Burden", "Supported under rental maintenance agreement", "Optional Monthly / Bi-Monthly / Quarterly Alpha service plan"],
-        ["Upgrade Flexibility", "Scale up or switch tonnage as warehouse contracts shift", "Trade in existing unit toward a newer electric or diesel model"],
+        [
+          "Capital Outlay",
+          "Low upfront cost; predictable daily, weekly, or monthly fee",
+          "Capital purchase (lower entry on refurbished Toyota units)",
+        ],
+        [
+          "Seasonal Peaks & Breakdowns",
+          "Add or swap units fast without idle yard assets",
+          "Fixed fleet capacity unless supplemented by rental",
+        ],
+        [
+          "Maintenance Burden",
+          "Supported under rental maintenance agreement",
+          "Optional Monthly / Bi-Monthly / Quarterly Alpha service plan",
+        ],
+        [
+          "Upgrade Flexibility",
+          "Scale up or switch tonnage as warehouse contracts shift",
+          "Trade in existing unit toward a newer electric or diesel model",
+        ],
       ],
     },
     sections: [
@@ -138,19 +178,39 @@ export const blogArticles: BlogArticle[] = [
     category: "Warehouse Fitment",
     title: "Reach Truck vs Counterbalance Forklift: Aisle Width & Racking Fitment",
     metaDescription:
-      "Know when a Singapore warehouse needs a stand-on or sit-on reach truck versus a 3-wheel or 4-wheel counterbalance forklift for pallet racking.",
+      "Know when a Singapore warehouse needs a stand-on, sit-on, or double-deep pantograph reach truck versus a counterbalance forklift for pallet racking.",
     publishedAt: "2026-12-08",
     readTime: "4 min read",
     imageKey: "workshopService",
     directAnswer:
-      "Select a reach truck when your selective pallet racking exceeds 4.5 metres or when warehouse aisles are narrow (typically around 2.7–3.0 m), allowing you to add more pallet positions per square foot. Select a counterbalance forklift when you also load lorries and containers directly from ground level.",
+      "Select a reach truck or double-deep pantograph model when selective pallet racking exceeds 4.5 metres or when warehouse aisles are narrow, allowing more pallet positions per square foot. Select a counterbalance forklift when you also load lorries and containers directly from ground level.",
     table: {
-      headers: ["Feature", "Counterbalance (3-Wheel / 4-Wheel)", "Electric Reach Truck (Stand-On / Sit-On)"],
+      headers: [
+        "Feature",
+        "Counterbalance (3-Wheel / 4-Wheel)",
+        "Electric Reach Truck (Stand-On / Sit-On)",
+      ],
       rows: [
-        ["Typical Aisle Need", "Wider turning aisle (3-wheel tighter than 4-wheel)", "Narrower high-bay racking aisles"],
-        ["Mast & Lift Height", "Typically 3.0 m – 6.0 m", "High-bay warehouse racking elevations"],
-        ["Outdoor / Dock Ramp Use", "Yes — large tyres handle dock plates & outdoor tarmac", "Smooth indoor concrete warehouse floors only"],
-        ["Core Models at Alpha", "Toyota 8FBN / 8FD, HELI, AntOn CBH/CBM", "Toyota 6FBR / 7FBR / 8FBRS, Komatsu reach trucks"],
+        [
+          "Typical Aisle Need",
+          "Wider turning aisle (3-wheel tighter than 4-wheel)",
+          "Narrower high-bay racking aisles",
+        ],
+        [
+          "Mast & Lift Height",
+          "Typically 3.0 m – 6.0 m",
+          "High-bay warehouse racking elevations (up to 10.7 m on Double Deep)",
+        ],
+        [
+          "Outdoor / Dock Ramp Use",
+          "Yes — large tyres handle dock plates & outdoor tarmac",
+          "Smooth indoor concrete warehouse floors only",
+        ],
+        [
+          "Core Models at Alpha",
+          "Toyota 8FBN / 8FD, HELI, AntOn CBH/CBM",
+          "Toyota 7FBR / 8FBR / 8FBRS / 8FBRE, HELI Double Deep G Series / Pantograph",
+        ],
       ],
     },
     sections: [
@@ -168,7 +228,7 @@ export const blogArticles: BlogArticle[] = [
       {
         heading: "2. Need Racking Layout Advice Alongside Forklift Selection?",
         paragraphs: [
-          "Alpha Forklifts supports both racking layout planning and fleet supply so aisle spacing, rack beam loads, and reach-truck turning geometry work together on day one.",
+          "Alpha Forklifts supports both racking layout planning and fleet supply so aisle spacing, rack beam loads, and reach-truck or double-deep pantograph turning geometry work together on day one.",
         ],
       },
     ],
@@ -187,10 +247,26 @@ export const blogArticles: BlogArticle[] = [
     table: {
       headers: ["Inspection Area", "What Technicians Check", "Why It Prevents Downtime"],
       rows: [
-        ["Exterior & Safety", "Tyres, forks, safety beacons, blue spots, horn & seat switch", "Maintains bizSAFE site compliance and safe operator visibility"],
-        ["Operation & Hydraulics", "Mast chains, lift/tilt cylinders, hoses & control valves", "Catches oil weeping and chain stretch before mast failure"],
-        ["Electrical & Battery", "Contactors, wiring harnesses, cell voltage & charger output", "Protects traction motors and extends battery cycle life"],
-        ["Engine & Drivetrain", "Engine oil, air/fuel filters, cooling system & brake response", "Prevents overheating and sudden yard breakdowns"],
+        [
+          "Exterior & Safety",
+          "Tyres, forks, safety beacons, blue spots, horn & seat switch",
+          "Maintains bizSAFE site compliance and safe operator visibility",
+        ],
+        [
+          "Operation & Hydraulics",
+          "Mast chains, lift/tilt cylinders, hoses & control valves",
+          "Catches oil weeping and chain stretch before mast failure",
+        ],
+        [
+          "Electrical & Battery",
+          "Contactors, wiring harnesses, cell voltage & charger output",
+          "Protects traction motors and extends battery cycle life",
+        ],
+        [
+          "Engine & Drivetrain",
+          "Engine oil, air/fuel filters, cooling system & brake response",
+          "Prevents overheating and sudden yard breakdowns",
+        ],
       ],
     },
     sections: [

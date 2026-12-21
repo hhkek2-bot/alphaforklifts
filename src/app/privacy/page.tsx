@@ -32,7 +32,7 @@ export default function PrivacyPage() {
             {siteConfig.legalName} ({siteConfig.address.full}) collects contact details only when you voluntarily contact our team via WhatsApp, telephone, email ({siteConfig.contacts.email}), our embedded AI assistant, or our online store ({siteConfig.webstore.storeUrl}) for forklift rental, sales, maintenance, or spare parts quotations.
           </p>
           <p className="text-sm leading-relaxed text-[#374151] sm:text-base">
-            We use basic aggregated web analytics to understand page visits and enquiry actions without selling personal data to third parties. To update or remove your enquiry details, email {siteConfig.contacts.email} or call {siteConfig.contacts.officePhones[0].display}.
+            We use basic aggregated web analytics to understand page visits and enquiry actions without selling personal data to third parties. To update or remove your enquiry details, email {siteConfig.contacts.email} or call {siteConfig.contacts.primaryOfficeDisplay}.
           </p>
         </div>
       </section>

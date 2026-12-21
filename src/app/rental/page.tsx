@@ -10,7 +10,7 @@ import { Breadcrumbs } from "@/components/Breadcrumbs";
 export const metadata = buildPageMetadata({
   title: "Forklift Rental Singapore | Diesel, Electric & Reach Trucks",
   description:
-    "Rent diesel forklifts (up to 12T), electric forklifts (up to 7T), reach trucks, stackers, telehandlers & scissor lifts in Singapore. Short & long-term.",
+    "Rent diesel & electric forklifts (1.5T–25T), reach trucks, double deep / pantograph trucks, stackers & scissor lifts in Singapore. Short & long-term.",
   path: "/rental/",
 });
 
@@ -40,7 +40,7 @@ export default function RentalPage() {
                 Forklift &amp; Material Handling Rental in Singapore
               </h1>
               <p className="max-w-2xl text-base leading-relaxed text-[#374151]">
-                Alpha Forklifts rents diesel forklifts (up to 12 tons), electric forklifts (up to 7 tons), stand-on and sit-on reach trucks, electric stackers, telehandlers, boom lifts, and scissor lifts (up to 16m) for 3PL logistics hubs, warehouses, and industrial sites across Singapore.
+                Alpha Forklifts rents diesel forklifts (up to 25 tons), electric forklifts (up to 25 tons), stand-on and sit-on reach trucks, double deep / pantograph reach trucks, electric stackers, and scissor lifts (up to 16m) for 3PL logistics hubs, warehouses, and industrial sites across Singapore.
               </p>
               <div className="flex flex-wrap items-center gap-4 pt-1">
                 <a
@@ -86,7 +86,7 @@ export default function RentalPage() {
               Rental Equipment Range
             </h2>
             <p className="text-sm leading-relaxed text-[#374151] sm:text-base">
-              Heavy Toyota, HELI, Mitsubishi, Komatsu, Nissan, Nichiyu, and aerial platform units maintained for reliable multi-shift warehouse and yard use.
+              Heavy Toyota, HELI, AntOn by Jungheinrich, Mitsubishi, Komatsu, Nissan, and aerial platform units maintained for reliable multi-shift warehouse and yard use.
             </p>
           </div>
 

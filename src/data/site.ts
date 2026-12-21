@@ -35,8 +35,8 @@ export const siteConfig = {
       "https://www.google.com/maps/search/?api=1&query=7+Yishun+Industrial+Street+1+Singapore+768162",
   },
   hours: {
-    weekdays: "Mon–Fri: 9:00am – 6:00pm",
-    saturday: "Sat: 9:00am – 1:00pm",
+    weekdays: "Mon–Fri: 8:30am – 5:30pm",
+    saturday: "Sat: 8:30am – 1:00pm",
     closed: "Closed: Sunday & Public Holidays",
   },
   certifications: ["bizSAFE Level 3"],
@@ -46,6 +46,8 @@ export const siteConfig = {
     primaryWhatsappDigits: "6586837138",
     primaryWhatsappDisplay: "+65 8683 7138",
     primaryPhoneHref: "tel:+6586837138",
+    primaryOfficeDisplay: "+65 6909 8371",
+    primaryOfficeHref: "tel:+6569098371",
     officePhones: [
       { display: "+65 6909 8370", href: "tel:+6569098370" },
       { display: "+65 6909 8371", href: "tel:+6569098371" },
@@ -53,7 +55,7 @@ export const siteConfig = {
     ],
     mobilePhones: [
       { display: "+65 8683 7138", href: "tel:+6586837138", hasWhatsapp: true },
-      { display: "+65 9878 2189", href: "tel:+6598782189", hasWhatsapp: false },
+      { display: "+65 8811 7383", href: "tel:+6588117383", hasWhatsapp: false },
       { display: "+65 9092 6073", href: "tel:+6590926073", hasWhatsapp: false },
     ],
   },
@@ -73,16 +75,16 @@ export const siteConfig = {
     {
       id: "toyota",
       name: "Toyota",
-      role: "Rental Fleet & Refurbished Pre-Owned Sales",
+      role: "Rental Fleet & Pre-Owned / New Sales",
       summary:
-        "Backbone of our Singapore rental and used-sales inventory—covering 7FD/8FD diesel counterbalance forklifts, 7FB/8FB/8FBN electric forklifts, and 6FBR/7FBR/8FBRS reach trucks backed by Toyota System of Active Stability (SAS).",
+        "Backbone of our Singapore rental and sales inventory—covering 8FD diesel counterbalance forklifts, 7FB/8FB/8FBN electric forklifts, 7FBR/8FBR/8FBRS/8FBRE reach trucks, and 8FBP electric order pickers backed by Toyota System of Active Stability (SAS).",
     },
     {
       id: "heli",
       name: "HELI",
       role: "New Diesel & Lithium-Ion Electric Forklifts",
       summary:
-        "Cost-effective heavy-duty diesel trucks (such as the G3 7-ton series) and zero-emission Lithium-Ion electric forklifts (up to 5-ton and 7-ton classes) built for indoor warehouses and outdoor yards.",
+        "Cost-effective heavy-duty diesel trucks (such as the G Series from 1.5T to 25 Tons) and weatherproof Lithium-Ion electric forklifts (from 1.5T to 25 Tons) built for indoor warehouses and outdoor yards.",
     },
     {
       id: "anton",
@@ -97,11 +99,9 @@ export const siteConfig = {
     "Mitsubishi",
     "Komatsu",
     "Nissan",
-    "Nichiyu",
     "TCM",
     "UniCarriers",
     "Hyster",
-    "Manitou",
     "Genie",
     "JLG",
   ],
@@ -118,7 +118,11 @@ export const siteConfig = {
       { label: "Forklift Rental Singapore", href: "/rental/" },
       { label: "New & Used Forklift Sales", href: "/sales/" },
       { label: "Maintenance, Reconditioning & Parts", href: "/services/" },
-      { label: "Online Rental & Buy Store", href: "https://onstore.alphaforklifts.com/", external: true },
+      {
+        label: "Online Rental & Buy Store",
+        href: "https://onstore.alphaforklifts.com/",
+        external: true,
+      },
     ],
     company: [
       { label: "About Alpha Forklifts", href: "/about/" },

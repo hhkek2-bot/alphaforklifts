@@ -29,7 +29,7 @@ export default function HomePage() {
 
   const highlightSales = [
     featuredSalesUnits[0], // AntOn PTL 1.5
-    featuredSalesUnits[4], // HELI G3 7T
+    featuredSalesUnits[4], // HELI G Series Diesel
     featuredSalesUnits[6], // Toyota 8FBN25
     featuredSalesUnits[2], // AntOn CBH 2.0
     featuredSalesUnits[5], // HELI Li-Ion
@@ -92,7 +92,7 @@ export default function HomePage() {
                 <ShieldCheck className="h-4 w-4 text-[#DF9C28]" aria-hidden="true" />
                 bizSAFE Level 3 Certified
               </span>
-              <span className="tabular-nums">Office: +65 6909 8370</span>
+              <span className="tabular-nums">Office: {siteConfig.contacts.primaryOfficeDisplay}</span>
               <span>Yishun Industrial St 1, Singapore</span>
             </div>
           </div>

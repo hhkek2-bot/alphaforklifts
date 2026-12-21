@@ -20,7 +20,7 @@ export const translations = {
     coreSections: [
       {
         title: "Sewaan Forklift Gudang & Tapak Kerja",
-        body: "Pilihan forklift diesel (sehingga 12 tan), forklift elektrik (sehingga 7 tan), reach truck berdiri & duduk, stacker elektrik, telehandler dan scissor lift sehingga 16m untuk kontrak jangka pendek atau panjang.",
+        body: "Pilihan forklift diesel (sehingga 25 tan), forklift elektrik (sehingga 25 tan), reach truck berdiri, duduk & Double Deep / Pantograph, stacker elektrik dan scissor lift sehingga 16m untuk kontrak jangka pendek atau panjang.",
         href: "/rental/",
         linkLabel: "Teroka Armada Sewaan →",
       },
@@ -59,7 +59,7 @@ export const translations = {
     coreSections: [
       {
         title: "核心业务：全系列叉车及高空作业设备租赁",
-        body: "提供柴油叉车（最高 12 吨）、电动平衡重叉车（最高 7 吨）、站驾/坐驾前移式叉车（Reach Truck）、电动堆高机、伸缩臂叉车及最高 16 米剪叉式升降机，支持短租与长期合约。",
+        body: "提供柴油叉车（最高 25 吨）、电动平衡重叉车（最高 25 吨）、站驾/坐驾及 Double Deep / 剪刀叉前移式叉车（Reach Truck）、电动堆高机及最高 16 米剪叉式升降机，支持短租与长期合约。",
         href: "/rental/",
         linkLabel: "查看租赁车队 →",
       },
