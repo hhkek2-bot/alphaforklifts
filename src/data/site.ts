@@ -91,7 +91,7 @@ export const siteConfig = {
       name: "AntOn by Jungheinrich",
       role: "Authorised Jungheinrich Partner · Lithium-Ion Range",
       summary:
-        "Simple, reliable preconfigured lithium-ion warehouse trucks—PTL 1.5 pallet trucks, PSM 1.2 pedestrian stackers, and CBH 2.0 / CBM 2.5–3.5 counterbalance forklifts ready for fast deployment.",
+        "Simple, reliable preconfigured lithium-ion warehouse trucks—PTL 1.5 pallet trucks, PSM 1.2 pedestrian stackers, and CBH 2.0 / CBM 2.5–3.5 4-wheel electric forklifts ready for fast deployment.",
     },
   ],
   additionalBrands: [

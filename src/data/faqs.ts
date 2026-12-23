@@ -36,7 +36,7 @@ export const homeFaqs: FaqItem[] = [
   {
     question: "Which main forklift brands do you carry for rental and purchase?",
     answer:
-      "Our three core brands are Toyota (extensive owned rental and sales fleet including 8FD/8FB/8FBN/8FBR and 8FBP order pickers), HELI (new G Series diesel and weatherproof Lithium-Ion forklifts up to 25 tons, plus Double Deep / Pantograph reach trucks), and AntOn by Jungheinrich (Authorised Jungheinrich Partner for lithium-ion pallet trucks, stackers, and counterbalance trucks). We also service and trade Mitsubishi, Komatsu, Nissan, TCM, Hyster, Genie, and JLG.",
+      "Our three core brands are Toyota (extensive owned rental and sales fleet including 8FD/8FB/8FBN/8FBR and 8FBP order pickers), HELI (new G Series diesel and weatherproof Lithium-Ion forklifts up to 25 tons, plus Double Deep / Pantograph reach trucks), and AntOn by Jungheinrich (Authorised Jungheinrich Partner for lithium-ion pallet trucks, stackers, and 4-wheel electric forklifts). We also service and trade Mitsubishi, Komatsu, Nissan, TCM, Hyster, Genie, and JLG.",
   },
   {
     question: "Can I check live forklift rental rates and available used units online?",
@@ -100,7 +100,7 @@ export const blogArticles: BlogArticle[] = [
       {
         heading: "1. Match Powertrain to Indoor Ventilation and Floor Type",
         paragraphs: [
-          "In enclosed Singapore warehouses and 3PL logistics hubs, diesel exhaust quickly builds up fumes and heat. Electric counterbalance trucks and reach trucks remove tailpipe emissions completely and pair cleanly with non-marking tyres.",
+          "In enclosed Singapore warehouses and 3PL logistics hubs, diesel exhaust quickly builds up fumes and heat. Electric forklifts and reach trucks remove tailpipe emissions completely and pair cleanly with non-marking tyres.",
           "For open construction yards, steel stockists, and heavy container or machinery lifts up to 25 tons, diesel and weatherproof heavy Lithium-Ion forklifts both deliver strong continuous gradeability.",
         ],
       },
@@ -183,11 +183,11 @@ export const blogArticles: BlogArticle[] = [
     readTime: "4 min read",
     imageKey: "workshopService",
     directAnswer:
-      "Select a reach truck or double-deep pantograph model when selective pallet racking exceeds 4.5 metres or when warehouse aisles are narrow, allowing more pallet positions per square foot. Select a counterbalance forklift when you also load lorries and containers directly from ground level.",
+      "Select a reach truck or double-deep pantograph model when selective pallet racking exceeds 4.5 metres or when warehouse aisles are narrow, allowing more pallet positions per square foot. Select a diesel counterbalance or standard electric forklift when you also load lorries and containers directly from ground level.",
     table: {
       headers: [
         "Feature",
-        "Counterbalance (3-Wheel / 4-Wheel)",
+        "Diesel Counterbalance & Electric Forklifts",
         "Electric Reach Truck (Stand-On / Sit-On)",
       ],
       rows: [

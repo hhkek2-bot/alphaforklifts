@@ -39,13 +39,13 @@ export const rentalCategories: RentalCategory[] = [
   },
   {
     id: "electric-forklift",
-    title: "Electric Counterbalance Forklifts",
+    title: "Electric Forklifts",
     capacityRange: "1.5T – 25T · 3-Wheel up to 2T",
     environment: "3PL Warehouses & Weatherproof Yards",
     summary:
       "Zero-emission 4-wheel and compact 3-wheel electric forklifts from Toyota, HELI, and AntOn by Jungheinrich for clean indoor logistics and outdoor yards.",
     specs: [
-      "Electric counterbalance 1.5T to 25T · 3-wheel electric up to 2T",
+      "Electric forklifts 1.5T to 25T · 3-wheel electric up to 2T",
       "Lead-acid traction or opportunity-charge Lithium-Ion options",
       "Low noise and tight turning radius for indoor aisles",
     ],
@@ -145,12 +145,13 @@ export const liveRentalRatesSnapshot: LiveStoreRentalUnit[] = [
     storeUrl: "https://onstore.alphaforklifts.com/equipments/electric_forklift",
   },
   {
-    model: "Toyota 8FBR15 Reach Truck (1.5T)",
+    model: "2019 Toyota 8FBR15 Reach Truck (1.5T)",
     category: "Reach Truck",
-    dailySgd: "Request Quote",
-    weeklySgd: "Request Quote",
-    monthlySgd: "Request Quote",
-    storeUrl: "https://onstore.alphaforklifts.com/equipments/reach_truck",
+    dailySgd: "SGD 550",
+    weeklySgd: "SGD 650",
+    monthlySgd: "SGD 850",
+    storeUrl:
+      "https://onstore.alphaforklifts.com/equipment/6808f7e027b4ef308b59ee30",
   },
   {
     model: "2012 Caterpillar DP55N Diesel Forklift (5.5T)",
@@ -161,12 +162,13 @@ export const liveRentalRatesSnapshot: LiveStoreRentalUnit[] = [
     storeUrl: "https://onstore.alphaforklifts.com/equipments/diesel_forklift",
   },
   {
-    model: "HELI CPD35 – 3.5 Ton Lithium-Ion Battery Forklift",
-    category: "Lithium-Ion Electric Forklift",
-    dailySgd: "Request Quote",
-    weeklySgd: "Request Quote",
-    monthlySgd: "Request Quote",
-    storeUrl: "https://onstore.alphaforklifts.com/equipments/electric_forklift",
+    model: "2023 HELI CPD35-GB3Li-M 3.5T Lithium-Ion Forklift",
+    category: "Electric Forklift",
+    dailySgd: "SGD 800",
+    weeklySgd: "SGD 950",
+    monthlySgd: "SGD 1,350",
+    storeUrl:
+      "https://onstore.alphaforklifts.com/equipment/69157c6b709f571541a8fc9d",
   },
 ];
 

@@ -14,7 +14,7 @@ export const mediaAssets = {
   },
   toyotaLineup: {
     src: "/images/alpha/toyota-fleet-lineup.webp",
-    alt: "Toyota electric counterbalance, diesel, reach truck, and warehouse material handling lineup",
+    alt: "Toyota electric, diesel counterbalance, reach truck, and warehouse material handling lineup",
     width: 1600,
     height: 1000,
   },
@@ -49,8 +49,8 @@ export const mediaAssets = {
     height: 500,
   },
   toyotaElectric8fbn25: {
-    src: "/images/alpha/toyota-electric-8fbn25.webp",
-    alt: "Toyota 4-wheel electric counterbalance forklift operating in a Singapore warehouse",
+    src: "/images/alpha/heli-electric-warehouse.webp",
+    alt: "HELI electric forklift operating inside a modern logistics warehouse",
     width: 1200,
     height: 750,
   },
@@ -62,7 +62,7 @@ export const mediaAssets = {
   },
   toyotaSalesElectric: {
     src: "/images/alpha/toyota-sales-electric-studio.webp",
-    alt: "Refurbished Toyota 8FBN electric counterbalance forklift studio view",
+    alt: "Refurbished Toyota 8FBN electric forklift studio view",
     width: 1200,
     height: 750,
   },
@@ -74,19 +74,19 @@ export const mediaAssets = {
   },
   toyotaCounterbalanceStudio: {
     src: "/images/alpha/toyota-counterbalance-studio.webp",
-    alt: "Toyota counterbalance forklift studio view",
+    alt: "Toyota diesel counterbalance forklift studio view",
     width: 1200,
     height: 750,
   },
   heliDiesel7t: {
     src: "/images/alpha/heli-diesel-7t.webp",
-    alt: "HELI G Series heavy diesel forklift",
+    alt: "HELI G Series heavy diesel counterbalance forklift",
     width: 1200,
     height: 750,
   },
   heliElectric5t: {
     src: "/images/alpha/heli-electric-5t.webp",
-    alt: "HELI 5-ton lithium-ion electric counterbalance forklift",
+    alt: "HELI lithium-ion electric forklift",
     width: 1200,
     height: 750,
   },
@@ -104,13 +104,13 @@ export const mediaAssets = {
   },
   antonCbh20: {
     src: "/images/alpha/anton-cbh20.webp",
-    alt: "AntOn by Jungheinrich CBH 2.0 four-wheel electric counterbalance forklift",
+    alt: "AntOn by Jungheinrich CBH 2.0 four-wheel electric forklift",
     width: 1200,
     height: 750,
   },
   antonCbm35: {
     src: "/images/alpha/anton-cbm35.webp",
-    alt: "AntOn by Jungheinrich CBM 2.5 to 3.5 ton electric counterbalance forklift",
+    alt: "AntOn by Jungheinrich CBM 2.5 to 3.5 ton electric forklift",
     width: 1200,
     height: 750,
   },
@@ -122,9 +122,9 @@ export const mediaAssets = {
   },
   stackerStudio: {
     src: "/images/alpha/stacker-studio.webp",
-    alt: "Electric pedestrian stacker up to 1.4 tons for warehouse pallet handling",
-    width: 800,
-    height: 500,
+    alt: "AntOn by Jungheinrich electric pedestrian stacker inside warehouse aisle",
+    width: 1200,
+    height: 750,
   },
   telehandlerStudio: {
     src: "/images/alpha/telehandler-studio.webp",

@@ -62,7 +62,7 @@ export const featuredSalesUnits: SalesUnitCard[] = [
     powertrain: "Lithium-Ion 4-Wheel Electric",
     priceSingle: "Request Quote",
     highlights: [
-      "Stable 4-wheel counterbalance geometry from 2.0T to 3.5T",
+      "Stable 4-wheel electric forklift geometry from 2.0T to 3.5T",
       "Fast opportunity charging between warehouse shifts",
       "Suitable for indoor and sheltered dock operations",
     ],
@@ -79,7 +79,7 @@ export const featuredSalesUnits: SalesUnitCard[] = [
     powertrain: "Lithium-Ion 4-Wheel Electric",
     priceSingle: "Request Quote",
     highlights: [
-      "Heavy electric counterbalance for 2.5T–3.5T pallet loads",
+      "Heavy electric forklift for 2.5T–3.5T pallet loads",
       "Lower energy & servicing cost vs legacy IC fleets",
       "Trade-in welcome for older diesel or electric units",
     ],

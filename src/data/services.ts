@@ -72,7 +72,7 @@ export const partsAndAccessories: PartsCategory[] = [
   {
     title: "PU & Solid Pneumatic Tyres",
     description:
-      "Polyurethane load wheels for reach trucks and solid pneumatic tyres for indoor/outdoor counterbalance forklifts.",
+      "Polyurethane load wheels for reach trucks and solid pneumatic tyres for diesel counterbalance and electric forklifts.",
     imageKey: "partsTyres",
   },
   {

@@ -206,7 +206,7 @@ export default function HomePage() {
                 Three Core Brands Backed by Workshop Expertise
               </h2>
               <p className="text-base leading-relaxed text-[#374151]">
-                Whether your operation needs proven Toyota counterbalance and reach trucks, new HELI heavy diesel and lithium-ion fleets, or preconfigured AntOn by Jungheinrich electric equipment, we align every recommendation to aisle width, load weight, and shift pattern.
+                Whether your operation needs proven Toyota diesel counterbalance and electric reach trucks, new HELI heavy diesel and lithium-ion fleets, or preconfigured AntOn by Jungheinrich electric equipment, we align every recommendation to aisle width, load weight, and shift pattern.
               </p>
               <div className="space-y-4 pt-2">
                 {siteConfig.coreBrands.map((brand) => (

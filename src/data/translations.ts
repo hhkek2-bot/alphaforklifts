@@ -26,7 +26,7 @@ export const translations = {
       },
       {
         title: "Jualan Forklift Baharu, Terpakai & Tukar Beli",
-        body: "Tumpuan jenama utama Toyota (unit terpakai & baik pulih), HELI (diesel & elektrik Lithium-Ion baharu), dan AntOn by Jungheinrich (trak palet & counterbalance Lithium-Ion). Terima tukar beli unit lama.",
+        body: "Tumpuan jenama utama Toyota (unit terpakai & baik pulih), HELI (diesel & elektrik Lithium-Ion baharu), dan AntOn by Jungheinrich (trak palet & forklift elektrik Lithium-Ion). Terima tukar beli unit lama.",
         href: "/sales/",
         linkLabel: "Lihat Katalog Jualan →",
       },
